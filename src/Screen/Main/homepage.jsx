@@ -442,7 +442,7 @@ export const HomePage = () => {
         </div>
 
         <h1
-          className="hero-headline hero-gradient-text font-black tracking-tight mb-4"
+          className="hero-headline hero-gradient-text font-semibold tracking-tight mb-3"
         >
           Unified Multimodal Multi-Agent AI Platform
         </h1>
@@ -594,12 +594,11 @@ export const HomePage = () => {
         <div className="flex items-center justify-between flex-wrap gap-4 pb-2">
           <div>
             <h2
-              style={{ fontSize: fontSize.h2 }}
-              className="text-white font-bold tracking-tight"
+              className="text-xl text-white font-semibold tracking-tight"
             >
               Specialized Modality Agents
             </h2>
-            <p style={{ color: colors.textSecondary }} className="text-sm mt-0.5">
+            <p style={{ color: colors.textSecondary }} className="text-xs mt-0.5">
               Targeted domain agents coordinated through conditional supervisor state routing
             </p>
           </div>
@@ -652,12 +651,12 @@ export const HomePage = () => {
 
                   {/* Title & Technical Subtitle */}
                   <div>
-                    <h3 className="text-lg font-bold text-white tracking-tight">
+                    <h3 className="text-base font-semibold text-white tracking-tight">
                       {agent.title}
                     </h3>
                     <p
                       style={{ color: agent.theme.color }}
-                      className="text-xs font-mono font-semibold tracking-wide uppercase mt-0.5"
+                      className="text-[11px] font-mono font-medium tracking-wide uppercase mt-0.5"
                     >
                       {agent.subtitle}
                     </p>
@@ -713,7 +712,7 @@ export const HomePage = () => {
                 <FiLayers className="w-5 h-5" />
               </div>
               <div>
-                <h3 className="text-base font-bold text-white tracking-tight">
+                <h3 className="text-sm font-semibold text-white tracking-tight">
                   Supervisor Multi-Agent LangGraph Workflow
                 </h3>
                 <p className="text-xs text-gray-400">
@@ -730,30 +729,30 @@ export const HomePage = () => {
           {/* Interactive Pipeline Visualization Steps */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 relative">
             <div className="p-4 rounded-xl bg-white/3 border border-white/5 flex flex-col gap-2 pipeline-connector">
-              <span className="text-[10px] font-mono text-indigo-400 font-bold uppercase tracking-wider">
+              <span className="text-[10px] font-mono text-indigo-400 font-semibold uppercase tracking-wider">
                 Node 1: Ingest
               </span>
-              <h4 className="text-sm font-semibold text-white">User Request</h4>
+              <h4 className="text-xs font-medium text-white">User Request</h4>
               <p className="text-xs text-gray-400 leading-relaxed">
                 Prompt, Audio, Image, or Video payload entering the graph.
               </p>
             </div>
 
             <div className="p-4 rounded-xl bg-emerald-500/5 border border-emerald-500/20 flex flex-col gap-2 pipeline-connector">
-              <span className="text-[10px] font-mono text-emerald-400 font-bold uppercase tracking-wider">
+              <span className="text-[10px] font-mono text-emerald-400 font-semibold uppercase tracking-wider">
                 Node 2: Supervisor
               </span>
-              <h4 className="text-sm font-semibold text-white">Intent & Modality Router</h4>
+              <h4 className="text-xs font-medium text-white">Intent & Modality Router</h4>
               <p className="text-xs text-gray-400 leading-relaxed">
                 Evaluates modality keywords, file formats, and conditionally dispatches.
               </p>
             </div>
 
             <div className="p-4 rounded-xl bg-purple-500/5 border border-purple-500/20 flex flex-col gap-2">
-              <span className="text-[10px] font-mono text-purple-400 font-bold uppercase tracking-wider">
+              <span className="text-[10px] font-mono text-purple-400 font-semibold uppercase tracking-wider">
                 Node 3: Execution
               </span>
-              <h4 className="text-sm font-semibold text-white">Specialized Agent</h4>
+              <h4 className="text-xs font-medium text-white">Specialized Agent</h4>
               <p className="text-xs text-gray-400 leading-relaxed">
                 Text, Audio, Image, or Video tool pipeline processes and logs state.
               </p>
